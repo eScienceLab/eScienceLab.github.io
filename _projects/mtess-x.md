@@ -9,7 +9,7 @@ website: https://elixirtess.github.io/mTeSS-X/
 start_date: 2024-10-01
 end_date: 2026-09-30
 duration: 24 months
-expired: false
+expired: true
 project_reference: https://www.oscars-project.eu/projects/mtess-x-scaling-training-portal-federation-ris-through-multi-tenanting-and-exchange
 ---
 
