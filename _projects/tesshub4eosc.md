@@ -9,7 +9,7 @@ logo: tesshub4eosc.png
 start_date: 2026-05-06
 end_date: 2026-11-06
 duration: 6 months
-expired: false
+expired: true
 project_reference: https://eosc.eu/horizon-europe-projects/tesshub4eosc
 ---
 
