@@ -27,7 +27,7 @@ Starting with the social sciences and humanities, the project combines five conn
 
 The ARCH Framework will define AI readiness across the research lifecycle, including data preparation and quality, metadata, provenance, access conditions, portability, reproducibility and responsible AI practice. The accompanying ARCH Toolkit will provide assessment methods, profiles, guidance, validation tools and reference implementations.
 
-The infrastructure platform will integrate https://galaxyproject.org/, COMPSs and Onedata. This will support AI model training, fine-tuning and inference across cloud and HPC resources while retaining information about the data, software and workflows used to produce research results.
+The infrastructure platform will integrate Galaxy, COMPSs and Onedata. This will support AI model training, fine-tuning and inference across cloud and HPC resources while retaining information about the data, software and workflows used to produce research results.
 
 ## Research use cases
 
